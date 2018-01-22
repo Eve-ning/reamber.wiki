@@ -1,3 +1,3 @@
-# Mania Multi Tool Wiki
+# amber Wiki
 
 Under Progress
