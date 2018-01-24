@@ -27,19 +27,19 @@ You can check this box to immediately see the changes in the graphs when you alt
 ❗️ If you experience heavy lag, turn this off or lower the **Intermediate Point** value.
 
 ### Linear Function
-#### ⚫️Initial SV 
+#### ⚫️ Initial SV 
 This SV specifies the initial SV which is placed on the first note.
 
-#### ⚫️End SV
+#### ⚫️ End SV
 This SV specifies the end SV which is placed on the last note.
 
 ### Sine Function
-#### ⚫️Amplitude
+#### ⚫️ Amplitude
 This value specifies the amplitude of the function by **%**.
 
 This is relative to the **Initial SV**.
 
-#### ⚫️Offset
+#### ⚫️ Offset
 This value offsets the sine function by **% of π**.
 
 #### ⚫️ Frequency
