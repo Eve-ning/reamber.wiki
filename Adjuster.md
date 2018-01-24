@@ -12,7 +12,7 @@ The Adjuster lets you adjust SVs/BPMs
 
 ***
 
-## ⚪️ Parameters
+### ⚪️ Parameters
 
 #### ⚫️ Adjust Type
 Choose which type of TimingPoint to adjust.
