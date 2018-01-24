@@ -21,7 +21,7 @@ This SV is located at the very last note, normalizing the speed according to the
 
 ***
 
-## ⚪️ Parameters
+### ⚪️ Parameters
 
 #### ⚫️ Initial SV
 This is where you specify your Initial SV
@@ -35,6 +35,8 @@ It is measured by % distance from the **current note** and the **following note*
 
 #### ⚫️ Average SV
 This is where you specify your Average SV
+
+***
 
 ## Limits
 ❗️ osu!mania limits usable SVs from 0.1 - 10.0, hence adjusting the threshold will result in changing limits to Initial SV.
