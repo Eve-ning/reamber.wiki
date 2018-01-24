@@ -16,5 +16,7 @@ Copier copies Timing Points to specified Hit Objects
 
 ## ✖️ No Parameters
 
+***
+
 ## Limits
 ❗️ Take note that copied Timing Points may overlap.
