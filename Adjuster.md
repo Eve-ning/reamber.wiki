@@ -40,7 +40,7 @@ This adds directly to the values of Timing Points.
 
 ***
 
-### Options
+### ⚪️ Options
 
 #### ⚫️ Auto Zero
 The program sets the **Zero** to the average SV.
@@ -57,7 +57,7 @@ You can check this box to immediately see the changes in the graphs when you alt
 
 ***
 
-### Graph Type
+### ⚪️ Graph Type
 
 **You can specify which type of Graphs you would like to see.**
 
