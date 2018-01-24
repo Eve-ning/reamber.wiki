@@ -38,6 +38,8 @@ This adds directly to the values of Timing Points.
 
 ❕ Multiply is applied **after** Add.
 
+***
+
 ### Options
 
 #### ⚫️ Auto Zero
@@ -53,12 +55,16 @@ You can check this box to immediately see the changes in the graphs when you alt
 
 ❗️ If you experience heavy lag, turn this off.
 
+***
+
 ### Graph Type
 
 **You can specify which type of Graphs you would like to see.**
 
 #### 📈 Line
 #### 📈 Scatter
+
+***
 
 ## Limits
 ❗️ Limits to certain values are set to prevent any crashing of the program. The current values given are such that it is beginner friendly.
