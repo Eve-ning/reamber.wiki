@@ -12,7 +12,7 @@ This SV is located at the very last note, normalizing the speed according to the
 
 ***
 
-## Input
+## [Input](https://github.com/Eve-ning/amber/wiki/Input-Type)
 **✔️ Editor HitObject**
 
 **✔️ HitObject**
