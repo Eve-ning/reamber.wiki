@@ -19,21 +19,30 @@ Both of these functions are **added** directly to each other to create the Two-P
 
 ***
 
-## ⚪️ Parameters
+### ⚪️ Parameters
 
 #### ⚫️ Live Graph Update
 You can check this box to immediately see the changes in the graphs when you alter the sliders.
 
 ❗️ If you experience heavy lag, turn this off or lower the **Intermediate Point** value.
 
-### Linear Function
+#### ⚫️ Intermediate Points
+This value changes the number of SVs/BPMs generated in the program and in the graph.
+
+❗️ Note that the higher the value, the slower it would be to process the graph.
+
+***
+
+### ⚪️ Linear Function
 #### ⚫️ Initial SV 
 This SV specifies the initial SV which is placed on the first note.
 
 #### ⚫️ End SV
 This SV specifies the end SV which is placed on the last note.
 
-### Sine Function
+***
+
+### ⚪️ Sine Function
 #### ⚫️ Amplitude
 This value specifies the amplitude of the function by **%**.
 
@@ -45,10 +54,7 @@ This value offsets the sine function by **% of π**.
 #### ⚫️ Frequency
 This value alters the **x value** through multiplication by **%**.
 
-#### ⚫️ Intermediate Points
-This value changes the number of SVs/BPMs generated in the program and in the graph.
-
-❗️ Note that the higher the value, the slower it would be to process the graph.
+***
 
 ## Limits
 ❗️ Limits to certain values are set to prevent any crashing of the program. The current values given are such that it is beginner friendly.
