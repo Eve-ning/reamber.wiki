@@ -18,13 +18,13 @@ _\* It can still be updated_
 - Two Point Function (TPF)
 - Normalizer
 - Adjuster
+- Map Pack Splitter
 
 ### Planned Updates:
 
 _\* It may or may not happen_
 
 - UI Revamp
-- Map Pack Splitter
 - Function to Measure Line Motion
 - Sequencer
 - Pattern Generator
