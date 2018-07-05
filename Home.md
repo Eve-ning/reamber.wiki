@@ -1,4 +1,4 @@
-![amberLogo](http://puu.sh/z235w/e2127a205c.png)
+![amberLogo](https://i.imgur.com/HULYUwZ.png)
 # What is amber?
 _**amber** is a reboot of my previous project, sv-tool, which has now been abandoned for various reasons._
 
