@@ -1,14 +1,14 @@
 # Brief Description
-Stutter is a SV generating function that generates 2 SVs as follows:
+Stutter is a SV/BPM generating function that generates multiple SV as follows:
 
-#### Initial SV
-This SV is placed on the notes given, giving it the initial SV as provided
+#### Initial SV/BPM
+This SV/BPM is placed on the notes given, giving it the initial SV/BPM as provided
 
-#### Second SV
-This SV is used to normalize the Initial SV effect such that it matches the Average SV provided
+#### Threshold SV/BPM
+This SV/BPM is used to normalize the Initial SV/BPM effect such that it matches the Average SV/BPM provided
 
-#### End SV
-This SV is located at the very last note, normalizing the speed according to the Average SV provided
+#### End SV/BPM
+This SV/BPM is located at the very last note, normalizing the speed according to the Average SV/BPM provided
 
 ***
 
@@ -23,18 +23,18 @@ This SV is located at the very last note, normalizing the speed according to the
 
 ### ⚪️ Parameters
 
-#### ⚫️ Initial SV
-This is where you specify your Initial SV
+#### ⚫️ Initial SV/BPM
+This is where you specify your Initial SV/BPM
 
 #### ⚫️ Threshold
-Threshold is where you would like to place your **Second SV**
+Threshold is where you would like to place your **Threshold SV/BPM**
 
 It is measured by % distance from the **current note** and the **following note**
 
-📃 _Eg. **THRESHOLD 50** will put the Second SV in the middle of all notes_
+📃 _Eg. **THRESHOLD 50** will put the Threshold SV/BPM in the middle of all notes_
 
-#### ⚫️ Average SV
-This is where you specify your Average SV
+#### ⚫️ Average SV/BPM
+This is where you specify your Average SV/BPM
 
 ***
 
