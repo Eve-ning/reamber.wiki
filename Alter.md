@@ -16,12 +16,16 @@ The Alter lets you adjust Timing Points with a variety of functions
 
 #### ⚫️ Multiply/Add Values By
 Multiplies/Adds all values by a certain amount
+
 ❕ Values may exceed limits not accounted for by osu!
+
 ❕ Negative values are also valid
 
 #### ⚫️ Multiply/Add Offset By
 Multiplies/Adds all offsets by a certain amount
+
 ❕ Values may exceed limits not accounted for by osu!
+
 ❕ Negative values are also valid
 
 #### ⚫️ Delete nth
