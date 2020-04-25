@@ -17,7 +17,7 @@ This SV/BPM is located at the very last note, normalizing the speed according to
 
 **✔️ HitObject**
 
-**❌ TimingPoint**
+**✔️ TimingPoint**
 
 ***
 
@@ -31,7 +31,7 @@ Threshold is where you would like to place your **Threshold SV/BPM**
 
 It is measured by % distance from the **current note** and the **following note**
 
-📃 _Eg. **THRESHOLD 50** will put the Threshold SV/BPM in the middle of all notes_
+📃 _Eg. **THRESHOLD 0.5** will put the Threshold SV/BPM in the middle of all notes_
 
 #### ⚫️ Average SV/BPM
 This is where you specify your Average SV/BPM
@@ -39,4 +39,4 @@ This is where you specify your Average SV/BPM
 ***
 
 ## Limits
-❗️ osu!mania limits usable SVs from 0.1 - 10.0, hence adjusting the threshold will result in changing limits to Initial SV.
+❗️ osu!mania limits usable SVs from 0.01 - 10.0, hence adjusting the threshold will result in changing limits to Initial SV.
