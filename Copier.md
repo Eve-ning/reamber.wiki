@@ -14,7 +14,10 @@ Copier copies Timing Points to specified Hit Objects
 ***
 
 ## [Input](https://github.com/Eve-ning/amber/wiki/Input-Type)
-❗️ **Take note that one input must be HitObject/Editor HitObject and the other should be Timing Point**
+
+👍 You can copy to and from any type of input.
+
+📝 Editor HitObjects will be casted to HitObjects.
 
 **✔️ Editor HitObject**
 
