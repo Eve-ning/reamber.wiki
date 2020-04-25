@@ -22,5 +22,5 @@ Normalizes charts with changing BPMs
 
 ### ⚪️ Parameters
 
-#### ⚫️ Manual Override
+#### ⚫️ Manual BPM
 Instead of picking BPMs from the list, you can manually override and pick a BPM on your own to normalize to.
