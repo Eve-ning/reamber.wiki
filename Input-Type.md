@@ -49,6 +49,10 @@ This can be retrieved by copying lines directly from the Timing Point Tab in the
 
 This can be retrieved by copying code under [TimingPoint] in the map's .osu.
 
+#### Putting
+
+You can directly insert TimingPoints by just pasting it in the Timing Point Tab in the editor
+
 #### Note
 
 ❗️ The second parameter being positive usually means it's a BPM, if it is negative it is an SV.
