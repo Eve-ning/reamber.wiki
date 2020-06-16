@@ -1,3 +1,7 @@
+# Important: [Input Type](https://github.com/Eve-ning/reamber/wiki/Input-Type)
+
+I heavily recommend reading about Input Type in order to know what inputs are accepted
+
 # What is amber?
 _**amber** is a reboot of my previous project, sv-tool, which has now been abandoned for various reasons._
 
